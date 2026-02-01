@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="no">
+<head> 
+
+    <!-- Her linkes et globalt CSS skript, et css skirpt med spesifke regler for denne siden og til font awsome fonten jeg har valgt-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mine-prosjekter</title>
+    <link rel="stylesheet" href="style-mp.css">
+    <link rel="stylesheet" href="style-global.css">
+    <script src="https://kit.fontawesome.com/963b9a0483.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Her lages en klasse for bakgrunden for headeren og en som er for knappene og symbolene i den -->
+
+    <div class="header"> 
+        <div class="navigasjon">
+            <i class="fa-regular fa-house" style="color: #ffffff;"></i>
+            <a href="index.html"><button id="hjem-knapp">Hjem</button></a>
+            <i class="fa-regular fa-folder" style="color: #ffffff;"></i>
+            <a href="mine_prosjekter.html"><button id="mine-prosjekter-knapp">Mine prosjekter</button></a>
+            <i class="fa-regular fa-user" style="color: #ffffff;"></i>
+            <a href="Om_meg.html"><button id="om-meg-knapp">Om meg</button> </a>
+            <i class="fa-regular fa-envelope" style="color: #ffffff;"></i>
+            <a href="kontakt_meg.html"><button id="kontakt-meg-knapp">Kontakt meg</button></a>
+        </div>
+    </div> 
+
+    <!-- Her er klassen for overskriften og klassen for hovedinnholdet-->
+
+    <div class="navn">
+        <h1 id="side-navn">Mine prosjekter</h1>
+    </div>
+
+    <!-- Her er den venstre boksen som inneholder klassen bilder som inneholder bilder av prosjektene mine-->
+
+    <div class="innhold">
+        <div class="venstre">
+            
+    <!--Her er klassen bilder som inneholder eventuelle bilder-->
+
+            <ul class="bilder">
+            <li><img id="img1" src="tekst_spill.png" alt=""></li>
+            <div id="imgesize">
+            <li><img id="img2" src="svindel_plakat.png" alt=""></li>
+            <li><img id="img3" src="film_plakat.png" alt=""></li></div>
+            <li><img id="img4" src="respawn.png" alt=""></li>
+            </ul>
+        </div> 
+
+    <!--Her er klassen midtre  som inneholder teksten på nettsiden og er til å bestemme at den skel være på midten og klassn tekst er for å kunne bestemme hvordan den skal se ut-->
+
+        <div class="midtre">
+            <article class="tekst">
+                <p>Tekst om mine prosjekter kommer her
+                    JavaScript tekstbasert spill
+                    Film plakat
+                    Spill event nettside
+                    Svindel plakat
+                    <br><br>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </p>
+            </article>
+        </div>
+        
+    <!-- Denne boksen er tom for å få midtstilt teksten-->
+
+        <div class="hoyre">
+        
+        </div>
+
+    </div>
+
+    <!--Her linkes java skipt koden-->
+
+    <script src="index.js"></script>
+</body>
+</html>

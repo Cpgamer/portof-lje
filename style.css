@@ -1,0 +1,52 @@
+
+/*Her defineres felles regler for klassene, venstre, midtre og hoyre på om-meg siden blant annet størelsen, fargene og plassering*/
+
+.innhold {
+    display: flex;
+    background-color: #cd9eef;
+    color: white;
+    height: 25rem;
+}
+
+/*her defineres regler for størelsen og plasseringen på bilde på siden*/
+
+.innhold #img1{
+    display: flex;
+    justify-content: flex-start;
+    width: 25rem;
+    margin-top: 1.5rem;
+}
+
+/*Her defineres regler for størelsene på boksene/klassene venstre det er regler for størelsen på boksen/klassen */
+
+.venstre {
+    display: flex;
+    flex: 1;
+    width: 5rem;
+}
+
+/*Her defineres regler for klassen blomster som gjelder for alle blomstene på siden, regleene gjør at blomstene legger seg under hverandre og blir like store*/
+
+.blomster {
+    display: flex;
+    flex-direction: column;
+    width: 5rem;
+}
+
+.blomster img {
+    max-height:106px;
+}
+
+/*Her defineres regler for størelsene på boksene/klassene midtre og hoyre det er regler for størelsen på boksene*/
+
+.midtre {
+    display: flex;
+    flex: 2;
+}
+
+.hoyre {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    width: 5rem;
+}

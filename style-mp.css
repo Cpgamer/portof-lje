@@ -1,0 +1,95 @@
+
+/*Her defineres felles regler for klassene, venstre, midtre og hoyre på mine-proskjeter siden blant annet størelsen, fargene og plassering*/
+
+.innhold {
+    display: flex;
+    background-color: #cd9eef;
+    color: white;
+    height: 100%;
+    flex:2;
+}
+
+/*Her defineres en regel for plassering av teksten på siden som passer på at det blir luft mellom bildene og teksten*/
+
+.tekst {
+    margin-right: 5rem;
+}
+
+/*Her defineres regler for størelsene på boksene/klassene venstre, midtre og hoyre*/
+
+.venstre {
+    display: flex;
+    flex: 2
+}
+
+.midtre {
+    display: flex;
+    flex: 2
+}
+
+.hoyre {
+    display: flex;
+    justify-content: center;
+    flex: 2;
+}
+
+/*her defineres regler for størelsen og plasseringen på bildene*/
+
+.innhold #img1 {
+    display: flex;
+    justify-content: flex-start;
+    width: 15rem;
+    padding-right: 2.5rem;
+}
+
+ .innhold #img2 {
+    display: flex;
+    width: 12rem;
+    padding-right: 2.5rem;
+} 
+
+ .innhold #img3 {
+    display: flex;
+    width: 12rem;
+    padding-right: 2.5rem;
+}
+
+.innhold #img4{
+    display: flex;
+    justify-content: flex-start;
+    width: 12rem;
+    padding-right: 2.5rem;
+}
+
+/*Her defineres regler for at bildene skal legge seg under hverandre og fjerner prikkene fra liste taggen*/
+
+.innhold .bilder {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+ /*Her defineres reglen passer også på at bilde 2 og 3 legges ved siden sv hverandre*/
+
+.bilder #imgesize{
+    display: flex;   
+}
+
+/*Her spesifiseres størelsen på bildene og avstanden fra grensen på containeren*/
+
+#imgesize img{
+     width: 12rem;
+     padding-right: 2.5rem;
+     padding-top: 2.5rem;
+     padding-bottom: 2.5rem;
+}
+
+/*Her spesifiseres plasseringen til teksten på mine-prosjekter*/
+
+.tekst {
+    text-align: center;   
+}
+
+
+
+

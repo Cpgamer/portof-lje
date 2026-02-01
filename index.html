@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    
+    <!-- Her linkes et globalt CSS skript, et css skirpt med spesifke regler for denne siden og til font awsome fonten jeg har valgt-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hjem</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-global.css">
+    <script src="https://kit.fontawesome.com/963b9a0483.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Her lages en klasse for bakgrunden for headeren og en som er for knappene og symbolene i den -->
+
+    <div class="header"> 
+        <div class="navigasjon">
+            <i class="fa-regular fa-house" style="color: #ffffff;"></i>
+            <a href="index.html"><button id="hjem-knapp">Hjem</button></a>
+            <i class="fa-regular fa-folder" style="color: #ffffff;"></i>
+            <a href="mine_prosjekter.html"><button id="mine-prosjekter-knapp">Mine prosjekter</button></a>
+            <i class="fa-regular fa-user" style="color: #ffffff;"></i>
+            <a href="Om_meg.html"><button id="om-meg-knapp">Om meg</button> </a>
+            <i class="fa-regular fa-envelope" style="color: #ffffff;"></i>
+            <a href="kontakt_meg.html"><button id="kontakt-meg-knapp">Kontakt meg</button></a>
+        </div>
+    </div>
+
+    <!-- Her er klassen for overskriften og klassen for hovedinnholdet-->
+
+    <div class="navn">
+        <h1 id="side-navn">Elena Holmen</h1>
+    </div>
+
+    <!-- Her er klassen for hovedinnholdet som er delt inn i tre bokser (klassene venstre , midtre og hoyre for å få god kontroll på plasseringen av elementer på nettsiden -->
+
+    <div class="innhold">
+        
+    <!-- Her er den venstre boksen (klassen som heter venstre) som inneholder klassen  blomster for alle blomstene og blomstene på venstre side -->
+
+            <div class="venstre">
+                <div class="blomster">
+                    <img src="Blomst.png" alt="">
+                    <img src="Blomst.png" alt="">
+                    <img src="Blomst.png" alt="">
+                    <img src="Blomst.png" alt="">
+                </div>
+
+    <!--Her er klassen bilder som inneholder eventuelle bilder-->
+
+                    <div class="bilder">
+                        <img id="img1" src="hjem_bilde.jpg" alt="">
+                    </div>
+           
+            </div>
+        
+    <!--Klassen midtre inneholder teksten på nettsiden for å bestemme at den skel være på midten og klassn tekst er for å kunne bestemme hvordan den skal se ut-->
+
+            <div class="midtre">
+                <article class="tekst"><p>Min nåværende kunnskap innen IT og mitt ønske om utvikling innen faget.<br><br>magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat</p>
+                </article>
+
+    <!-- Her er den høyre boksen (klassen som heter hoyre) som inneholder klassen  blomster for alle blomstene -->
+    
+
+            <div class="hoyre">
+                <div class="blomster">
+                <img src="Blomst.png" alt="">
+                <img src="Blomst.png" alt="">
+                <img src="Blomst.png" alt="">
+                <img src="Blomst.png" alt="">
+                </div>
+            </div>
+        </div> 
+    </div>
+
+    
+
+</div>
+
+    <!--Her linkes java skipt koden-->
+
+    <script src="index.js"></script> 
+</body>
+</html>

@@ -1,0 +1,39 @@
+
+/*Her defineres felles regler for klassene, venstre, midtre og hoyre på om-meg siden blant annet størelsen, fargene og plassering*/
+
+.innhold {
+    display: flex;
+    background-color: #cd9eef;
+    color: white;
+    height: 25rem;    
+}
+
+/*her defineres regler for størelsen og plasseringen på bilde på siden*/
+
+.innhold #img1 {
+    display: flex;
+    justify-content: center;
+    width: 15rem;
+}
+
+/*Her defineres regler for størelsene på boksene/klassene venstre, midtre og hoyre og regler for størelsen og avstanden til neste boks*/
+
+.venstre {
+    display: flex;
+    justify-content: center;
+}
+
+.venstre img {
+    width: 400px;
+    object-fit: cover;
+    margin: 40px 40px 40px 40px;
+}
+
+.midtre {
+    display: flex;
+
+}
+
+.hoyre {
+    display: flex;
+}

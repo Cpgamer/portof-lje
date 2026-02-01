@@ -1,0 +1,122 @@
+
+/*Her spesifisees reglene for teksten som bare er på kontakt meg siden*/
+
+.tekst {
+    flex: 0 0 50%;
+    text-align: center;
+}
+
+/*Her spesifiseres reglene for venstre boks/klasse som f.eks størrelse og pga at venstre klassen inneholder kontakt skjema , er det også spesifisert hvordan bak frunnen skal se ut . med box-shadow og backdrop-filter*/
+
+.venstre {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    margin: auto;
+    padding-left: 2.5rem;
+    border-radius: 0.313rem;
+    box-shadow: 0 0 0.313rem rgb(0,0 ,0.358 );
+    backdrop-filter: blur(0.313rem);
+    background: rgba(255, 255, 255, 0.358);
+}
+
+/*Her  defineres reglene for utseende til alle navnene på feltene i kontakt skjermaet*/
+
+label {
+    display: block;
+    margin-bottom: 0.313rem;
+}
+
+/*Her defineres reglene for størrelse, utseende og fargene til feltene i kontakt skjermaet*/
+
+input, textarea {
+    width: 90%;
+    padding: 0.625rem;
+    margin-bottom: 0.625rem;
+    border: 0.063rem solid #092408;
+    border-radius: 0.313rem;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+/*Her defineres reglene for animasjoner på overskriften på kontakt skjemaet*/ 
+
+.venstre h2 {
+    animation: puls 1.5s infinite;
+}
+
+/*Her defineres reglene for plasseringen, utseende, fargene på send-inn knappen og at musen skal endre seg til en hånd når brukeren hovrer over knappen*/
+
+.venstre button {
+    margin-top: 1.5rem;
+    padding: 0.625rem 1.25rem;
+    background-color: #cd9eef;
+    color: #fff;
+    border: none;
+    border-radius: 0.313rem;
+    cursor: pointer;
+}
+
+/*Her defineres reglene for fargene til send-inn knappen når brukeren hovrer over den*/
+
+button:hover {
+    background-color: #fff;
+    color: #cd9eef;
+}
+
+/*Her defineres reglene for boksen som dukker opp når brukeren har sendt inn en melding */
+
+#response {
+    margin-top: 0.625rem;
+    border: 0.125rem solid #092408;
+    padding: 0.625rem;
+    border-radius: 0.313rem;
+    background-color: #cd9eef;
+    width: 90%;
+    color: #000;
+}
+
+
+/*Her defineres reglene for at boksen som dukker opp når brukeren har sendt inn en melding må være litt større hvis brukeren har brukt store bokstaver */
+
+#response strong {
+    margin-bottom: 0.313rem;
+}
+
+
+/*Her defineres reglene for hvilket felt som skal stå først, nummer 2 og nummer3*/
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/*Her defineres reglene for størelsen til den midtre boksen/klassen og at den skal plasseres i midten*/
+
+.midtre {
+    display: flex;
+    justify-content: center;
+    flex: 2;
+    
+}
+
+/*Her defineres reglene for at hele kontakt-skjemaet som det skal plasseres i starten av den venstre boksen/klassen og at skjemaets elementer skal legge seg under hverandre*/
+
+#kontakt-skjema {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/*Her defineres reglene for størelsen til den hoyre boksen/klassen*/
+
+.hoyre {
+    display: flex;
+    flex: 2;
+}

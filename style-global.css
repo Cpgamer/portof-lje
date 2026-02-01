@@ -1,0 +1,92 @@
+
+/*Her importerer jeg fonten jeg har valgt fra google fonts*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Her definerers regler som skal gjelde for hele body på alle sidene for eksempel fonten som skal brukes å max bredden på alle sidene*/
+
+body {
+    font-family: "Roboto", sans-serif;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*Her defineres reglene for header, jeg bruker blamdt annet display flex og justify content flex end for å si at alle elementer skal legges til høyre i slutten av headeren*/
+
+.header{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 1.25rem;
+    background-color: #cd9eef;
+    padding: 1.25rem;
+    
+}
+
+/*Her defineres regler for navigasjonsklassen som er klassen for knapper og symboler. Her bruker jeg flex for å få knappene og symbolene til å legge seg på linje i lik høyde. Uten dette hadde symbolene ligget høyere enn knappene*/
+
+.navigasjon {
+    display: flex;
+    height:50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigasjon a {
+    display: flex;
+    align-items: center;
+    text-decoration:none;
+}
+
+/*Her defineres felles regler for klassene, venstre, midtre og hoyre på alle sidene */
+
+.innhold {
+    display: flex;
+    background-color: #cd9eef;
+    color: white;
+    height: 100%;
+}
+
+/*her starter koden til alle knappene i headeren*/
+
+#hjem-knapp {
+    margin-left: .70rem;
+    margin-right: .70rem;
+    color: white;
+    background-color: #cd9eef;
+    
+}
+#mine-prosjekter-knapp {
+   margin-left: .70rem;
+    margin-right: .70rem; 
+    color: white;
+    background-color: #cd9eef;
+}
+#om-meg-knapp {
+   margin-left: .70rem;
+    margin-right: .70rem; 
+    color: white;
+    background-color: #cd9eef;
+}
+#kontakt-meg-knapp {
+   margin-left: .70rem;
+    margin-right: .70rem; 
+    color: white;
+    background-color: #cd9eef;
+}
+
+/*Her definere reglene for alle boksene rundt alle navnene/ overskriftene på sidene*/
+
+.navn {
+    background-color: white;
+    padding: 2.5rem;
+}
+
+/*Her defineres fargen på alle navvnene/overskriftene og at deres posisjon skal være sentrert med flex og justify-content*/
+
+#side-navn {
+    color: rgb(163, 121, 13);
+    display: flex;
+    justify-content: center;
+
+}

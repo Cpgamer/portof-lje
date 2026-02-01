@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+
+    <!-- Her linkes et globalt CSS skript, et css skirpt med spesifke regler for denne siden og til font awsome fonten jeg har valgt-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kontakt-meg</title>
+    <link rel="stylesheet" href="style-km.css">
+    <link rel="stylesheet" href="style-global.css">
+    <script src="https://kit.fontawesome.com/963b9a0483.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Her lages en klasse for bakgrunden for headeren og en som er for knappene og symbolene i den -->
+
+    <div class="header"> 
+        <div class="navigasjon">
+            <i class="fa-regular fa-house" style="color: #ffffff;"></i>
+            <a href="index.html"><button id="hjem-knapp">Hjem</button></a>
+            <i class="fa-regular fa-folder" style="color: #ffffff;"></i>
+            <a href="mine_prosjekter.html"><button id="mine-prosjekter-knapp">Mine prosjekter</button></a>
+            <i class="fa-regular fa-user" style="color: #ffffff;"></i>
+            <a href="Om_meg.html"><button id="om-meg-knapp">Om meg</button> </a>
+            <i class="fa-regular fa-envelope" style="color: #ffffff;"></i>
+            <a href="kontakt_meg.html"><button id="kontakt-meg-knapp">Kontakt meg</button></a>
+        </div>
+    </div>
+
+    <!-- Her er klassen for overskriften og klassen for hovedinnholdet-->
+
+    <div class="navn"><h1 id="side-navn">Kontakt meg</h1></div>
+     
+    <!-- klassen for hovedinnholdet er delt inn i tre bokser for å få god kontroll på plasseringen av elementer på nettsiden -->
+
+    <div class="innhold">
+
+    <!-- Her er den venstre boksen som inneholder kontakt-skjemaet, onsubit er der for å få java skript koden til å fungere og return false er for å ungå at nettsiden reloder automatisk når man klikker på send inn knappen, fordi det gjorde at java skript koden ikke blir lest. Input er for og si til pc-en at her skal brukeren kunne skrive inn noe i feltene -->
+        
+        <div class="venstre">
+            <h2>Kontakt-skjema</h2>
+            <form id="kontakt-skjema" onsubmit="submitForm(event); return false;">
+            <label for="name">Navn:</label>
+            <input type="text" id="name" name="name" required autocomplete="off" name>
+
+    <!--Label er for at det skal stå hva du skal skrive i feltet og autocomplete er for å bestemme om det skal komme opp forslag om hva pc-en tror du prøver å skrive eller ikke-->            
+    
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" required autocomplete="on" email>
+
+            <label for="message">Melding:</label>
+            <input type="text" id="message" name="message" rows="5" required autocomplete="off" message>
+
+            <button type="submit">Send inn</button>
+            </form>
+
+            <div id="response"></div>
+        </div> 
+
+    <!--Klassen midtre inneholder teksten på nettsiden for å bestemme at den skel være på midten og klassn tekst er for å kunne bestemme hvordan den skal se ut-->
+
+        <div class="midtre">
+            <article class="tekst">
+                <p>Du kan kontakte meg på <br> <br>
+                Epost: Exsample@gmail.com<br><br>
+                eller på <br><br>
+                telefon: 123 45 678 </p></article>
+            
+            
+
+        </div>
+        
+    <!-- Denne boksen er tom for å få midtstilt teksten-->
+
+    <div class="hoyre">
+
+    </div>
+    </div>
+
+    <!--Her linkes java skipt koden-->
+
+    <script 
+        src="index.js">
+    </script> 
+     
+</body>
+</html>
